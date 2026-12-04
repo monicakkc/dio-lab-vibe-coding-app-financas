@@ -214,6 +214,7 @@ Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição
 Além do conceito e do PRD, este repositório contém uma implementação funcional do aplicativo, construída com **React + Vite + Tailwind CSS**.
 
 - **Nome do app:** Clara — finanças sem complicação
+- **Demo online:** https://monicakkc.github.io/dio-lab-vibe-coding-app-financas/
 - **Código-fonte:** [`src/`](./src)
 - **Documentação do projeto** (funcionalidades, como rodar, decisões e limitações): [PROJETO.md](./PROJETO.md)
 
