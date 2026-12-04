@@ -182,11 +182,21 @@ O MVP deve ajudar a verificar se pessoas iniciantes conseguem:
 Priorize primeiro uma experiência funcional de ponta a ponta: chat com confirmação, lista de transações, resumo visual e criação de metas. Mantenha o produto preparado para conectar posteriormente um backend e serviços de interpretação de linguagem natural, sem afirmar que integrações financeiras já existem.
 ```
 
-- Prints ou pequenos vídeos das interações com a IA;
-<img width="1853" height="816" alt="image" src="https://github.com/user-attachments/assets/901e291d-dc08-4dd7-9a84-9f9fca3a9a88" />
-
 - Um resumo do que o seu **App de Finanças Pessoais** faz;
   Aplicativo de finanças pessoais para iniciantes, com uma experiência simples e acolhedora. A pessoa deve conseguir registrar receitas e despesas conversando em linguagem natural, acompanhar seus gastos e metas     em telas claras e receber dicas educativas de um “Agente Financeiro”.
+
+- Prints ou pequenos vídeos das interações com a IA:
+  No Lovable, v.
+<img width="1853" height="816" alt="image" src="https://github.com/user-attachments/assets/901e291d-dc08-4dd7-9a84-9f9fca3a9a88" />
+  No OpenCode, utilizando o DeepSeek v4.1
+<img width="1327" height="569" alt="image" src="https://github.com/user-attachments/assets/579e0656-a3aa-4669-b0f6-6ffddcbaa8c0" />
+
+- Telas dos Apps gerados:
+
+  No Lovable:
+<img width="1685" height="828" alt="image" src="https://github.com/user-attachments/assets/e26794b9-fbbf-416b-bfc1-e9e3589d8a7b" />
+
+  No OpenCode:
 
 ## 💬 Conclusão
 
