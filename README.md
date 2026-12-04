@@ -197,6 +197,11 @@ Priorize primeiro uma experiência funcional de ponta a ponta: chat com confirma
 <img width="1685" height="828" alt="image" src="https://github.com/user-attachments/assets/e26794b9-fbbf-416b-bfc1-e9e3589d8a7b" />
 
   No OpenCode:
+<img width="1132" height="793" alt="image" src="https://github.com/user-attachments/assets/59df5469-fa7a-45b0-bcf7-36041b18a41e" />
+<img width="1120" height="758" alt="image" src="https://github.com/user-attachments/assets/e3dbfe90-b08e-414d-a216-b15a2a2ec4b1" />
+<img width="1127" height="778" alt="image" src="https://github.com/user-attachments/assets/192a684d-799b-411b-be41-5474cff77dd6" />
+<img width="1135" height="770" alt="image" src="https://github.com/user-attachments/assets/ea173b5e-5e14-4c54-b710-64ca78762a68" />
+
 
 ## 💬 Conclusão
 
